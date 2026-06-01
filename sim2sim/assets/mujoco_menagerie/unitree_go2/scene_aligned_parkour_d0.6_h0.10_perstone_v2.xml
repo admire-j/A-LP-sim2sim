@@ -1,0 +1,31 @@
+<mujoco model="go2 aligned parkour parkour d0.6 per-stone box v2">
+  <include file="go2.xml"/>
+
+  <statistic center="0 0 0.1" extent="0.8"/>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="-130" elevation="-20"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3"
+      markrgb="0.8 0.8 0.8" width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 1.5" dir="0 0 -1" directional="true"/>
+    <geom name="pit_floor" type="box" pos="0 0 -0.6500" size="8.000 2.000 0.150" rgba="0.4 0.35 0.3 1" friction="1.0 0.005 0.0001" condim="3"/>
+    <geom name="spawn_plat" type="box" pos="-6.8525 0 -0.0250" size="1.1475 2.000 0.0250" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+    <geom name="end_plat" type="box" pos="4.2500 0 -0.0250" size="3.6500 2.000 0.0250" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+    <geom name="stone_0" type="box" pos="-5.3500 0.1579 -0.0237" size="0.3500 0.4743 0.0250" euler="0.321751 0 0" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+    <geom name="stone_1" type="box" pos="-4.4500 -0.3579 -0.0237" size="0.3500 0.4743 0.0250" euler="-0.321751 0 0" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+    <geom name="stone_2" type="box" pos="-3.5500 0.1579 -0.0237" size="0.3500 0.4743 0.0250" euler="0.321751 0 0" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+    <geom name="stone_3" type="box" pos="-2.6500 -0.2579 -0.0237" size="0.3500 0.4743 0.0250" euler="-0.321751 0 0" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+    <geom name="stone_4" type="box" pos="-1.6500 0.1579 -0.0237" size="0.3500 0.4743 0.0250" euler="0.321751 0 0" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+    <geom name="stone_5" type="box" pos="-0.2500 -0.3597 -0.0230" size="0.7500 0.4885 0.0250" euler="-0.399515 0 0" friction="1.0 0.005 0.0001" condim="3" material="groundplane"/>
+  </worldbody>
+</mujoco>

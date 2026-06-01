@@ -1,0 +1,29 @@
+<mujoco model="go2 parkour scene">
+  <include file="go2.xml"/>
+
+  <statistic center="0 0 0.5" extent="5"/>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0.2 0.2 0.2"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="-130" elevation="-20" offwidth="1280" offheight="1280"/>
+    <quality shadowsize="4096"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3"
+      markrgb="0.8 0.8 0.8" width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2"/>
+    <material name="terrain_mat" rgba="0.5 0.55 0.5 1" specular="0.1" shininess="0.1"/>
+    <mesh name="parkour_terrain" file="parkour_terrain.obj" scale="1 1 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 5" dir="0 0 -1" directional="true"/>
+    <light pos="5 5 3" dir="-0.5 -0.5 -1" diffuse="0.4 0.4 0.3"/>
+    <!-- Mesh is in uncentered coords; shift by (-40, -10, 0) to align with terrain_origins -->
+    <geom name="terrain" type="mesh" mesh="parkour_terrain" material="terrain_mat"
+      pos="-40 -10 0" friction="1.0 0.005 0.0001" condim="3" conaffinity="1" contype="1"/>
+  </worldbody>
+</mujoco>

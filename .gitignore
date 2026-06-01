@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.ipynb_checkpoints/
+build/
+dist/
+
+# --- Training / run outputs (regenerated locally, not shared) ---
+logs/
+outputs/
+experiments/
+sim2sim/ckpts/
+MUJOCO_LOG.TXT
+
+# --- Recorded videos (large, regenerate with --record) ---
+*.mp4
+sim2sim/viz/videos/**/*.mp4
+
+# --- Other MuJoCo Menagerie robots (only unitree_go2 is vendored) ---
+sim2sim/assets/mujoco_menagerie/*
+!sim2sim/assets/mujoco_menagerie/unitree_go2/
+
+# --- Editor / OS / misc ---
+.vscode/
+.idea/
+.DS_Store
+*.bak
+*.bak_*
+.wrangler/
+
+# NOTE: deploy bundles sim2sim/artifacts/*.pt ARE committed on purpose
+# (so the policies run out-of-the-box). They are intentionally NOT ignored.

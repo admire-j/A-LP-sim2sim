@@ -1,0 +1,13 @@
+# Deployment-only dependencies for sim2sim (MuJoCo). Lightweight, CPU is fine,
+# IsaacLab is NOT required. Training/export instead needs the full IsaacLab env.
+#
+#   conda create -n alp_mj python=3.10 -y && conda activate alp_mj
+#   pip install -r sim2sim/requirements_deploy.txt
+#
+mujoco>=2.3.0
+torch>=1.13.0
+numpy>=1.21
+PyYAML>=6.0
+scipy>=1.7
+Pillow>=9.0
+mediapy>=1.1

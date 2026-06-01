@@ -1,0 +1,187 @@
+obs:
+  num_prop: 53
+  num_scan: 132
+  num_priv_explicit: 9
+  num_priv_latent: 29
+  num_hist: 10
+  total: 753
+robot:
+  joint_names:
+  - FL_hip_joint
+  - FR_hip_joint
+  - RL_hip_joint
+  - RR_hip_joint
+  - FL_thigh_joint
+  - FR_thigh_joint
+  - RL_thigh_joint
+  - RR_thigh_joint
+  - FL_calf_joint
+  - FR_calf_joint
+  - RL_calf_joint
+  - RR_calf_joint
+  default_joint_pos:
+  - 0.10000000149011612
+  - -0.10000000149011612
+  - 0.10000000149011612
+  - -0.10000000149011612
+  - 0.800000011920929
+  - 0.800000011920929
+  - 1.0
+  - 1.0
+  - -1.5
+  - -1.5
+  - -1.5
+  - -1.5
+  joint_pos_lim_lo:
+  - -1.0471998453140259
+  - -1.0471998453140259
+  - -1.0471998453140259
+  - -1.0471998453140259
+  - -1.5707999467849731
+  - -1.5707999467849731
+  - -0.5235999226570129
+  - -0.5235999226570129
+  - -2.7227001190185547
+  - -2.7227001190185547
+  - -2.7227001190185547
+  - -2.7227001190185547
+  joint_pos_lim_hi:
+  - 1.0471998453140259
+  - 1.0471998453140259
+  - 1.0471998453140259
+  - 1.0471998453140259
+  - 3.4906997680664062
+  - 3.4906997680664062
+  - 4.537899494171143
+  - 4.537899494171143
+  - -0.8377599120140076
+  - -0.8377599120140076
+  - -0.8377599120140076
+  - -0.8377599120140076
+  kp:
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  kd:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+control:
+  sim_dt: 0.005
+  decimation: 4
+  action_scale: 0.25
+  action_clip:
+  - -4.8
+  - 4.8
+  effort_limit:
+  - 35.0
+  - 35.0
+  - 35.0
+  - 35.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  - 40.0
+  saturation_effort:
+  - 35.0
+  - 35.0
+  - 35.0
+  - 35.0
+  - 45.0
+  - 45.0
+  - 45.0
+  - 45.0
+  - 45.0
+  - 45.0
+  - 45.0
+  - 45.0
+  velocity_limit:
+  - 52.4
+  - 52.4
+  - 52.4
+  - 52.4
+  - 30.1
+  - 30.1
+  - 30.1
+  - 30.1
+  - 30.1
+  - 30.1
+  - 30.1
+  - 30.1
+heightmap:
+  offset_xyz:
+  - 0.375
+  - 0.0
+  - 20.0
+  size:
+  - 1.65
+  - 1.5
+  resolution: 0.15
+  attach_yaw_only: true
+  body_clearance: 0.3
+  clip:
+  - -1.0
+  - 1.0
+obs_layout:
+  ang_vel_scale: 0.25
+  joint_vel_scale: 0.05
+  contact_offset: -0.5
+  contact_threshold: 2.0
+  heightmap_update_every: 5
+  history_zero_delta_yaw_slice:
+  - 6
+  - 8
+student:
+  depth_camera:
+    pos_in_base:
+    - 0.33
+    - 0.0
+    - 0.08
+    euler_deg_xyz:
+    - 180.0
+    - 70.0
+    - -90.0
+    convention: ros
+    raw_width: 106
+    raw_height: 60
+    focal_length_mm: 11.041
+    horizontal_aperture_mm: 20.955
+    vertical_aperture_mm: 12.24
+    max_distance_m: 2.0
+  depth_processing:
+    crop_slice:
+      row_start: 0
+      row_end: -2
+      col_start: 4
+      col_end: -4
+    resize_hw:
+    - 58
+    - 87
+    normalize: depth / max_distance - 0.5
+  deployment:
+    mode: pure_encoder
+    encoder_update_every: 5
+    yaw_scale: 1.5
+    action_delay_steps: 1

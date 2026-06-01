@@ -1,0 +1,200 @@
+{
+  "terrain": "parkour",
+  "difficulty": 0.6,
+  "meta": {
+    "horizontal_scale": 0.08,
+    "vertical_scale": 0.005,
+    "tile_size": [
+      16.0,
+      4.0
+    ],
+    "num_goals": 8,
+    "platform_len": 2.5,
+    "platform_height": 0.0,
+    "mid_y_cells": 25,
+    "stone_len_cells": 10,
+    "stone_width_cells": 12,
+    "last_stone_len_cells": 20,
+    "incline_height_cells": 30,
+    "last_incline_height_cells": 38,
+    "pit_depth_cells": -100
+  },
+  "pit_floor": {
+    "x_lo_cells": 0,
+    "x_hi_cells": 200,
+    "y_lo_cells": 0,
+    "y_hi_cells": 50,
+    "z_cells": -100
+  },
+  "spawn_platform": {
+    "x_lo_cells": 0,
+    "x_hi_cells": 31,
+    "y_lo_cells": 0,
+    "y_hi_cells": 50,
+    "z_cells": 0
+  },
+  "stones": [
+    {
+      "x_lo_cells": 33,
+      "x_hi_cells": 43,
+      "y_lo_cells": 21,
+      "y_hi_cells": 33,
+      "stone_len_cells": 10,
+      "stone_width_cells": 12,
+      "incline_height_cells": 30,
+      "pos_neg": 1,
+      "z_offset_cells": 0,
+      "is_last": false
+    },
+    {
+      "x_lo_cells": 43,
+      "x_hi_cells": 53,
+      "y_lo_cells": 17,
+      "y_hi_cells": 29,
+      "stone_len_cells": 10,
+      "stone_width_cells": 12,
+      "incline_height_cells": 30,
+      "pos_neg": -1,
+      "z_offset_cells": 0,
+      "is_last": false
+    },
+    {
+      "x_lo_cells": 54,
+      "x_hi_cells": 64,
+      "y_lo_cells": 21,
+      "y_hi_cells": 33,
+      "stone_len_cells": 10,
+      "stone_width_cells": 12,
+      "incline_height_cells": 30,
+      "pos_neg": 1,
+      "z_offset_cells": 0,
+      "is_last": false
+    },
+    {
+      "x_lo_cells": 67,
+      "x_hi_cells": 77,
+      "y_lo_cells": 16,
+      "y_hi_cells": 28,
+      "stone_len_cells": 10,
+      "stone_width_cells": 12,
+      "incline_height_cells": 30,
+      "pos_neg": -1,
+      "z_offset_cells": 0,
+      "is_last": false
+    },
+    {
+      "x_lo_cells": 78,
+      "x_hi_cells": 88,
+      "y_lo_cells": 22,
+      "y_hi_cells": 34,
+      "stone_len_cells": 10,
+      "stone_width_cells": 12,
+      "incline_height_cells": 30,
+      "pos_neg": 1,
+      "z_offset_cells": 0,
+      "is_last": false
+    },
+    {
+      "x_lo_cells": 91,
+      "x_hi_cells": 111,
+      "y_lo_cells": 16,
+      "y_hi_cells": 28,
+      "stone_len_cells": 20,
+      "stone_width_cells": 12,
+      "incline_height_cells": 38,
+      "pos_neg": -1,
+      "z_offset_cells": 0,
+      "is_last": true
+    }
+  ],
+  "end_landing": {
+    "x_lo_cells": 111,
+    "x_hi_cells": 200,
+    "y_lo_cells": 0,
+    "y_hi_cells": 50,
+    "z_cells": 0
+  },
+  "goals_cells": [
+    [
+      26.0,
+      25.0
+    ],
+    [
+      38.0,
+      27.0
+    ],
+    [
+      48.0,
+      23.0
+    ],
+    [
+      59.0,
+      27.0
+    ],
+    [
+      72.0,
+      22.0
+    ],
+    [
+      83.0,
+      28.0
+    ],
+    [
+      101.0,
+      22.0
+    ],
+    [
+      125.0,
+      25.0
+    ]
+  ],
+  "goal_heights_cells": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goals_xy": [
+    [
+      -5.92,
+      0.0
+    ],
+    [
+      -4.96,
+      0.16000000000000014
+    ],
+    [
+      -4.16,
+      -0.15999999999999992
+    ],
+    [
+      -3.2800000000000002,
+      0.16000000000000014
+    ],
+    [
+      -2.24,
+      -0.24
+    ],
+    [
+      -1.3599999999999994,
+      0.2400000000000002
+    ],
+    [
+      0.08000000000000007,
+      -0.24
+    ],
+    [
+      2.0,
+      0.0
+    ]
+  ],
+  "spawn_xyz": [
+    -7.0,
+    0.0,
+    0.42
+  ]
+}

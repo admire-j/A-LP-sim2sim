@@ -1,0 +1,160 @@
+{
+  "terrain": "parkour_gap",
+  "difficulty": 0.6,
+  "meta": {
+    "horizontal_scale": 0.08,
+    "vertical_scale": 0.005,
+    "tile_size": [
+      16.0,
+      4.0
+    ],
+    "num_goals": 8,
+    "platform_len": 2.5,
+    "platform_height": 0.0,
+    "mid_y_cells": 25,
+    "gap_size_cells": 6,
+    "half_valid_width_cells": 15,
+    "gap_depth_cells": -100
+  },
+  "spawn_platform": {
+    "x_lo_cells": 0,
+    "x_hi_cells": 31,
+    "y_lo_cells": 0,
+    "y_hi_cells": 50,
+    "z_cells": 0
+  },
+  "bridges": [
+    {
+      "x_lo_cells": 31,
+      "x_hi_cells": 51,
+      "y_lo_cells": 9,
+      "y_hi_cells": 39,
+      "z_cells": 0
+    },
+    {
+      "x_lo_cells": 57,
+      "x_hi_cells": 73,
+      "y_lo_cells": 14,
+      "y_hi_cells": 44,
+      "z_cells": 0
+    },
+    {
+      "x_lo_cells": 79,
+      "x_hi_cells": 91,
+      "y_lo_cells": 11,
+      "y_hi_cells": 41,
+      "z_cells": 0
+    },
+    {
+      "x_lo_cells": 97,
+      "x_hi_cells": 114,
+      "y_lo_cells": 9,
+      "y_hi_cells": 39,
+      "z_cells": 0
+    },
+    {
+      "x_lo_cells": 120,
+      "x_hi_cells": 133,
+      "y_lo_cells": 12,
+      "y_hi_cells": 42,
+      "z_cells": 0
+    },
+    {
+      "x_lo_cells": 139,
+      "x_hi_cells": 156,
+      "y_lo_cells": 7,
+      "y_hi_cells": 37,
+      "z_cells": 0
+    }
+  ],
+  "end_landing": {
+    "x_lo_cells": 162,
+    "x_hi_cells": 200,
+    "y_lo_cells": 0,
+    "y_hi_cells": 50,
+    "z_cells": 0
+  },
+  "goals_cells": [
+    [
+      30.0,
+      25.0
+    ],
+    [
+      43.0,
+      24.0
+    ],
+    [
+      65.0,
+      29.0
+    ],
+    [
+      85.0,
+      26.0
+    ],
+    [
+      106.0,
+      24.0
+    ],
+    [
+      127.0,
+      27.0
+    ],
+    [
+      148.0,
+      22.0
+    ],
+    [
+      180.0,
+      25.0
+    ]
+  ],
+  "goal_heights_cells": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goals_xy": [
+    [
+      -5.6,
+      0.0
+    ],
+    [
+      -4.5600000000000005,
+      -0.08000000000000007
+    ],
+    [
+      -2.8,
+      0.31999999999999984
+    ],
+    [
+      -1.2000000000000002,
+      0.08000000000000007
+    ],
+    [
+      0.4800000000000004,
+      -0.08000000000000007
+    ],
+    [
+      2.16,
+      0.16000000000000014
+    ],
+    [
+      3.84,
+      -0.24
+    ],
+    [
+      6.4,
+      0.0
+    ]
+  ],
+  "spawn_xyz": [
+    -7.0,
+    0.0,
+    0.42
+  ]
+}
